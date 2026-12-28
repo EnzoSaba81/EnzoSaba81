@@ -21,6 +21,7 @@ I'm a Computer Science student at Udelar, interested in technical support, Pytho
 ![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Java](https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/enzo-saba) | enzosaba81@gmail.com
