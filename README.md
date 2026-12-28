@@ -1,18 +1,25 @@
 # Ciao! I'm Enzo 👋
 
-### Backend Developer in training | Python Enthusiast | Uruguay
+### Computer Science Student | IT Support & Junior Developer | Uruguay
 
-I am a passionate developer focused on building efficient Backend solutions and automation scripts. I'm currently honing my skills in Python, API integration, and clean code practices to contribute to the Italian tech ecosystem.
+I'm a Computer Science student at Udelar, interested in technical support, Python backend and automation. I'm looking for my first opportunity in IT.
 
-- 🐍 **Focus:** Python Backend & Data Automation.
-- 🇮🇹 **Languages:** Spanish (Native), English (A2/Learning), Italian (B1/Learning).
-- ⚙️ **Currently learning:** Advanced Data Structures and SQL.
+- 🐍 **Focus:** IT Support, Python Backend & Automation
+- 🌍 **Languages:** Spanish (Native), Italian (B1), English (A2)
+- ⚙️ **Currently learning:** Data Structures, SQL and Networking
 
 ---
+
+### 🚀 Projects
+- [Metal Bands CRUD API](https://github.com/EnzoSaba81/metal-bands-crud-api): REST API built with FastAPI and SQLModel, with data validation.
+- [Euro Converter](https://github.com/EnzoSaba81/Euro-Converter-Api): converts euros using live rates from an external API.
 
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-📫 **How to reach me:** www.linkedin.com/in/enzo-saba | enzosaba81@gmail.com
+📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/enzo-saba) | enzosaba81@gmail.com
