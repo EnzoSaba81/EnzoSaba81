@@ -12,7 +12,7 @@ I'm a Computer Science student at Udelar, interested in technical support, Pytho
 
 ### 🚀 Projects
 - [Metal Bands CRUD API](https://github.com/EnzoSaba81/metal-bands-crud-api): REST API built with FastAPI and SQLModel, with data validation.
-- [Euro Converter](https://github.com/EnzoSaba81/Euro-Converter-Api): converts euros using live rates from an external API.
+- [Euro Converter](https://github.com/EnzoSaba81/Euro-Converter-Api): converts euros using the latest rates from an external API.
 - [IT Help Desk CLI Toolkit](https://github.com/EnzoSaba81/it-help-desk-cli-toolkit): command-line tool for basic network checks (work in progress).
 
 ### 🛠️ Tech Stack
