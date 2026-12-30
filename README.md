@@ -11,9 +11,10 @@ I'm a Computer Science student at Udelar, interested in technical support, Pytho
 ---
 
 ### 🚀 Projects
+- [IT Help Desk CLI Toolkit](https://github.com/EnzoSaba81/it-help-desk-cli-toolkit): command-line tool for basic network diagnostics, tested with pytest.
+- [GT Race Analyzer](https://github.com/EnzoSaba81/gt-race-analyzer): race pace analysis of GT endurance racing with Python, SQL and DuckDB (work in progress).
 - [Metal Bands CRUD API](https://github.com/EnzoSaba81/metal-bands-crud-api): REST API built with FastAPI and SQLModel, with data validation.
 - [Euro Converter](https://github.com/EnzoSaba81/Euro-Converter-Api): converts euros using the latest rates from an external API.
-- [IT Help Desk CLI Toolkit](https://github.com/EnzoSaba81/it-help-desk-cli-toolkit): command-line tool for basic network checks (work in progress).
 
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
